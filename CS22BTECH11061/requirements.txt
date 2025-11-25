@@ -1,0 +1,9 @@
+numpy
+tqdm
+torch
+swig
+ale-py
+gymnasium[classic_control,box2d,atari]
+opencv-python<4.9
+matplotlib
+ipython
